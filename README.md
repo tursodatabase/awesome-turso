@@ -215,6 +215,7 @@ Tools by the community.
 - [Undb](https://undb.io): An open-source, sqlite based nocode database platform & BaaS.
 - [bknd](https://bknd.io): Lightweight Firebase/Supabase alternative built to run anywhere
 - [skowt.cc](https://skowt.cc/): An open-source, free to use centralized game assets database.
+- [StudyTree](https://github.com/Quaint-Studios/StudyTree): Free, open-source interactive learning platform built on SvelteKit and Cloudflare Workers using isolated per-user Turso tenant databases.
 
 <h3 id="apps-websites">Apps & Websites</h3>
 
